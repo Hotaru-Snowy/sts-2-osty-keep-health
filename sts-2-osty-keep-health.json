@@ -1,0 +1,11 @@
+{
+  "id": "sts-2-osty-keep-health",
+  "name": "奥斯提保留血量",
+  "author": "草之爹",
+  "description": "允许奥斯提跨战斗保留血量",
+  "version": "v1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
